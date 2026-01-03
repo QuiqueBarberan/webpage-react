@@ -71,3 +71,13 @@ export default defineConfig([
   },
 ])
 ```
+
+## Despliegue en Cloudflare Pages
+
+Para desplegar este proyecto en Cloudflare Pages, utiliza la siguiente configuración en "Build settings":
+
+- **Build command**: `npm run build`
+- **Build output directory** (o Deploy command): `dist`
+
+*Nota: Asegúrate de que el Framework preset esté en "None" o "Vite" si está disponible.*
+
